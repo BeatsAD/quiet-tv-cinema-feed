@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "revision": 20261205000001,
+  "content_date": "2026-12-05",
+  "timezone": "Asia/Shanghai",
+  "published_at": "2026-12-02T16:00:48.556632+08:00",
+  "movie": {
+    "provider": "tmdb",
+    "id": 419430,
+    "title": "逃出绝命镇",
+    "year": 2017,
+    "overview": "克里斯与女友萝丝的恋情到了“见父母”的阶段，她邀请他去郊外与米西和迪安共度周末。起初，克里斯将这家人的过分殷勤理解为面对女儿跨种族恋爱时的紧张表现，但随周末渐深，一连串愈发令人不安的发现，将他引向一个他从未想象过的骇人真相。",
+    "summary": "克里斯与女友萝丝的恋情到了“见父母”的阶段，她邀请他去郊外与米西和迪安共度周末。起初，克里斯将这家人的过分殷勤理解为面对女儿跨种族恋爱时的紧张表现，但随周末渐深，一连串愈发令人不安的发现，将他引向一个他从未想象过的骇人真相。",
+    "text_locale": "zh-CN",
+    "rating": {
+      "provider": "TMDB",
+      "value": 7.6,
+      "vote_count": 19734
+    },
+    "source_url": "https://www.themoviedb.org/movie/419430"
+  },
+  "image": {
+    "path": "images/419430/28c9f543265675d6feb873e5efa8060883b65d3e76851c409d2ff2fc7c49f7e2.jpg",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 334116,
+    "sha256": "28c9f543265675d6feb873e5efa8060883b65d3e76851c409d2ff2fc7c49f7e2"
+  }
+}
