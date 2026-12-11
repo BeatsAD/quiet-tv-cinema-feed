@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "revision": 20261214000001,
+  "content_date": "2026-12-14",
+  "timezone": "Asia/Shanghai",
+  "published_at": "2026-12-11T11:29:40.975359+08:00",
+  "movie": {
+    "provider": "tmdb",
+    "id": 24238,
+    "title": "玛丽和麦克斯",
+    "year": 2009,
+    "overview": "1976年，8岁的玛丽·黛西·丁格尔（贝丝妮·惠特摩尔 Bethany Whitmore 配音）是澳大利亚墨尔本的一个小女孩，喜欢动画片“诺布利特”、甜炼乳和巧克力。玛丽的妈妈是个酒鬼，而在茶叶包装厂工作的父亲平日只喜欢制作鸟标本。孤独的玛丽没有朋友，某一天心血来潮给美国纽约市的马克思·杰瑞·霍罗威茨（菲利普·塞默·霍夫曼 Philip Seymour Hoffman 配音）写了一封信询问美国小孩从哪里来，并附上一根樱桃巧克力棒。44岁的马克思患有自闭症及肥胖，碰巧也喜欢看“诺布利特”动画片及吃巧克力。二人的笔友关系从1976年维持到1994年，期间各自经历了许多人生起伏，直到成年的玛丽（托妮·科莱特 Toni Collette 配音）终于来到纽约看望马克思……本片获2009年法国昂锡国际动画影展最佳动画长片奖，柏林国际电影节水晶熊奖及渥太华国际动画电影节最高奖。",
+    "summary": "1976年，8岁的玛丽·黛西·丁格尔（贝丝妮·惠特摩尔 Bethany Whitmore 配音）是澳大利亚墨尔本的一个小女孩，喜欢动画片“诺布利特”、甜炼乳和巧克力。",
+    "text_locale": "zh-CN",
+    "rating": {
+      "provider": "TMDB",
+      "value": 7.9,
+      "vote_count": 2403
+    },
+    "source_url": "https://www.themoviedb.org/movie/24238"
+  },
+  "image": {
+    "path": "images/24238/dfb9d52a6d22a8ccc3d654f83769094a87376db878c810c102d72acc07334ff5.jpg",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 250513,
+    "sha256": "dfb9d52a6d22a8ccc3d654f83769094a87376db878c810c102d72acc07334ff5"
+  }
+}
