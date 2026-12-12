@@ -1,29 +1,29 @@
 {
   "schema_version": 1,
-  "revision": 20261211000001,
-  "content_date": "2026-12-11",
+  "revision": 20261212000001,
+  "content_date": "2026-12-12",
   "timezone": "Asia/Shanghai",
-  "published_at": "2026-12-08T07:50:10.576048+08:00",
+  "published_at": "2026-12-09T05:57:06.277992+08:00",
   "movie": {
     "provider": "tmdb",
-    "id": 915935,
-    "title": "坠落的审判",
-    "year": 2023,
-    "overview": "在贾斯汀·特里耶这部荣获奥斯卡奖的杰作中，我们看得越近，却知得越少。这部诡谲迷人的法庭惊悚片，审视着真实与虚构彼此侵蚀的边界。作家桑德拉·沃伊特（桑德拉·惠勒，摄人心魄的演绎）擅长将自身经历转化为自虚构文学，当她因丈夫坠楼身亡的疑案受审时——这究竟是谋杀还是自杀？——一场审判逐渐揭开一个破碎家庭的层层内幕。特里耶以室内心理剧的极简张力为核心，通过复杂而灵动的剪辑，构筑出一桩悬案；其终极指向并非死亡本身，而是我们每个人隐匿的生存真相。[标准收藏]",
-    "summary": "在贾斯汀·特里耶这部荣获奥斯卡奖的杰作中，我们看得越近，却知得越少。这部诡谲迷人的法庭惊悚片，审视着真实与虚构彼此侵蚀的边界。",
+    "id": 1064486,
+    "title": "蜗牛回忆录",
+    "year": 2024,
+    "overview": "来自奥斯卡获奖动画师亚当·艾略特，这部苦乐参半的回忆录讲述了一位名叫格蕾丝·普德尔的忧郁女人的故事——她收集蜗牛、爱情小说和豚鼠。",
+    "summary": "来自奥斯卡获奖动画师亚当·艾略特，这部苦乐参半的回忆录讲述了一位名叫格蕾丝·普德尔的忧郁女人的故事——她收集蜗牛、爱情小说和豚鼠。",
     "text_locale": "zh-CN",
     "rating": {
       "provider": "TMDB",
-      "value": 7.5,
-      "vote_count": 3636
+      "value": 8.1,
+      "vote_count": 874
     },
-    "source_url": "https://www.themoviedb.org/movie/915935"
+    "source_url": "https://www.themoviedb.org/movie/1064486"
   },
   "image": {
-    "path": "images/915935/3cdebf382a4327ec1f0e391306fe49b1a5c13373e00a2df8c0d05e9d92e9ee19.jpg",
+    "path": "images/1064486/6c1c7383d581c01fc49d6aeaeda18bad930f04f98de26394165bd589e15c1647.jpg",
     "width": 1920,
     "height": 1080,
-    "bytes": 415796,
-    "sha256": "3cdebf382a4327ec1f0e391306fe49b1a5c13373e00a2df8c0d05e9d92e9ee19"
+    "bytes": 514140,
+    "sha256": "6c1c7383d581c01fc49d6aeaeda18bad930f04f98de26394165bd589e15c1647"
   }
 }
