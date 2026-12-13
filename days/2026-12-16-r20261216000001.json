@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "revision": 20261216000001,
+  "content_date": "2026-12-16",
+  "timezone": "Asia/Shanghai",
+  "published_at": "2026-12-13T10:00:34.419551+08:00",
+  "movie": {
+    "provider": "tmdb",
+    "id": 10386,
+    "title": "钢铁巨人",
+    "year": 1999,
+    "overview": "1950年代，一个巨型金属机器坠落在缅因州，令镇民惊恐。然而，这个机器人却与名叫霍加斯的九岁男孩成为了朋友。男孩必须保护它，使其免受镇民的偏见以及一心要摧毁机器人的政府特工的威胁。",
+    "summary": "1950年代，一个巨型金属机器坠落在缅因州，令镇民惊恐。然而，这个机器人却与名叫霍加斯的九岁男孩成为了朋友。",
+    "text_locale": "zh-CN",
+    "rating": {
+      "provider": "TMDB",
+      "value": 8.0,
+      "vote_count": 6517
+    },
+    "source_url": "https://www.themoviedb.org/movie/10386"
+  },
+  "image": {
+    "path": "images/10386/a127faecb46c22d56604fb527e9b51be81bf7d6a69cd1a99a6d83e9d2d7e94d6.jpg",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 600814,
+    "sha256": "a127faecb46c22d56604fb527e9b51be81bf7d6a69cd1a99a6d83e9d2d7e94d6"
+  }
+}
