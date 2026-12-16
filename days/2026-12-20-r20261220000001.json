@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "revision": 20261220000001,
+  "content_date": "2026-12-20",
+  "timezone": "Asia/Shanghai",
+  "published_at": "2026-12-17T03:55:41.647651+08:00",
+  "movie": {
+    "provider": "tmdb",
+    "id": 122,
+    "title": "指环王3：王者无敌",
+    "year": 2003,
+    "overview": "索伦大军围攻刚铎首都米那斯提力斯，人类王国亟待真正的国王归来。与此同时，弗罗多与山姆在咕噜的带领下深入魔多，踏上摧毁至尊魔戒的最后征程。改编自英国作家J.R.R.托尔金的奇幻小说《魔戒》第三部《王者归来》。",
+    "summary": "索伦大军围攻刚铎首都米那斯提力斯，人类王国亟待真正的国王归来。与此同时，弗罗多与山姆在咕噜的带领下深入魔多，踏上摧毁至尊魔戒的最后征程。",
+    "text_locale": "zh-CN",
+    "rating": {
+      "provider": "TMDB",
+      "value": 8.5,
+      "vote_count": 28077
+    },
+    "source_url": "https://www.themoviedb.org/movie/122"
+  },
+  "image": {
+    "path": "images/122/108ea12f188d8088b02e336edccc0aebc5cde4afa6fb7db3157f16ac00da03fb.jpg",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 365563,
+    "sha256": "108ea12f188d8088b02e336edccc0aebc5cde4afa6fb7db3157f16ac00da03fb"
+  }
+}
