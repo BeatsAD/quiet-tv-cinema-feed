@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "revision": 20261221000001,
+  "content_date": "2026-12-21",
+  "timezone": "Asia/Shanghai",
+  "published_at": "2026-12-18T00:36:08.891050+08:00",
+  "movie": {
+    "provider": "tmdb",
+    "id": 1311031,
+    "title": "鬼灭之刃：无限城篇 第一章 猗窝座再袭",
+    "year": 2025,
+    "overview": "当鬼杀队的成员和柱之人在为即将到来的与鬼的战斗做准备，完成共同的体能训练——柱之训练时，鬼舞辻无惨在产屋敷宅邸出现。由于鬼杀队的主公处于危险之中，炭治郎和柱急忙赶往总部，但却被鸣女推入一个神秘的异空间。炭治郎和鬼杀队的目标是鬼的堡垒——无限城。因此，鬼杀队和鬼之间的最终战斗的战场已经准备就绪。",
+    "summary": "当鬼杀队的成员和柱之人在为即将到来的与鬼的战斗做准备，完成共同的体能训练——柱之训练时，鬼舞辻无惨在产屋敷宅邸出现。",
+    "text_locale": "zh-CN",
+    "rating": {
+      "provider": "TMDB",
+      "value": 8.8,
+      "vote_count": 2437
+    },
+    "source_url": "https://www.themoviedb.org/movie/1311031"
+  },
+  "image": {
+    "path": "images/1311031/065ab73e524b3617dd9983276330274590e7f7db28f738dd7dbb766401dc3d5a.jpg",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 812426,
+    "sha256": "065ab73e524b3617dd9983276330274590e7f7db28f738dd7dbb766401dc3d5a"
+  }
+}
