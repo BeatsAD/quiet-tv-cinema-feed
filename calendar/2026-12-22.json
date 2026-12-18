@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "revision": 20261222000001,
+  "content_date": "2026-12-22",
+  "timezone": "Asia/Shanghai",
+  "published_at": "2026-12-19T00:15:17.384780+08:00",
+  "movie": {
+    "provider": "tmdb",
+    "id": 995133,
+    "title": "男孩、鼹鼠、狐狸和马",
+    "year": 2022,
+    "overview": "查理·麦克西的同名绘本改编的手绘动画，关于善良、友谊、勇气和希望，通过一段辛酸而真挚的旅程，讲述了一个男孩、一只鼹鼠、一只狐狸和一匹马，四个孤独的灵魂在寻找家的过程中结伴而行，并在彼此身上找到了自己存在的意义。",
+    "summary": "查理·麦克西的同名绘本改编的手绘动画，关于善良、友谊、勇气和希望，通过一段辛酸而真挚的旅程，讲述了一个男孩、一只鼹鼠、一只狐狸和一匹马，四个孤独的灵魂在寻找家的过程中结伴而行，并在彼此身上找到了自己存在的意义。",
+    "text_locale": "zh-CN",
+    "rating": {
+      "provider": "TMDB",
+      "value": 8.2,
+      "vote_count": 806
+    },
+    "source_url": "https://www.themoviedb.org/movie/995133"
+  },
+  "image": {
+    "path": "images/995133/fcd9d9d4e89f58733faaf6afe8094e54bf2a1f530409cf5ec5ac702e85792db0.jpg",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 605803,
+    "sha256": "fcd9d9d4e89f58733faaf6afe8094e54bf2a1f530409cf5ec5ac702e85792db0"
+  }
+}
